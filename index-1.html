@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>jhaua.store — Viral Reels Bundles for Indian Creators</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#07070d;--card:#0f0f1a;--card2:#131320;--border:#1c1c2e;
+  --accent:#ff4500;--gold:#ffd700;--green:#00e676;--purple:#a855f7;
+  --text:#f5f5ff;--muted:#7070a0;
+  --display:'Bebas Neue',sans-serif;--body:'Poppins',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);overflow-x:hidden;line-height:1.6}
+
+/* URGENCY BAR */
+.urgency-bar{
+  background:linear-gradient(90deg,#b30000,var(--accent),#b30000);
+  background-size:200% 100%;animation:barShift 3s linear infinite;
+  text-align:center;padding:9px 16px;font-size:.8rem;font-weight:700;letter-spacing:.5px;
+}
+@keyframes barShift{0%{background-position:0 0}100%{background-position:200% 0}}
+
+/* NAV */
+nav{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 28px;border-bottom:1px solid var(--border);
+  background:rgba(7,7,13,.96);backdrop-filter:blur(14px);
+  position:sticky;top:0;z-index:200;gap:16px;flex-wrap:wrap;
+}
+.logo{font-family:var(--display);font-size:1.7rem;letter-spacing:3px;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;text-decoration:none}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.82rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-btn{
+  background:var(--accent);color:#fff;padding:9px 20px;border-radius:6px;
+  font-weight:700;font-size:.8rem;text-decoration:none;
+  box-shadow:0 0 16px rgba(255,69,0,.4);transition:box-shadow .2s,transform .2s;white-space:nowrap;
+}
+.nav-btn:hover{box-shadow:0 0 28px rgba(255,69,0,.7);transform:translateY(-1px)}
+
+/* HERO */
+.hero{
+  text-align:center;padding:70px 20px 60px;
+  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,69,0,.13) 0%,transparent 70%);
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,215,0,.1);border:1px solid rgba(255,215,0,.3);
+  color:var(--gold);font-size:.7rem;font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;padding:6px 16px;border-radius:20px;margin-bottom:18px;
+}
+.hero h1{
+  font-family:var(--display);font-size:clamp(2.8rem,9vw,6rem);
+  line-height:1.0;letter-spacing:2px;max-width:860px;margin:0 auto 16px;
+}
+.hero h1 .hl{
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero-sub{color:var(--muted);font-size:1rem;max-width:520px;margin:0 auto 28px}
+.hero-stats{
+  display:flex;justify-content:center;gap:32px;flex-wrap:wrap;
+  margin-bottom:36px;
+}
+.h-stat .num{font-family:var(--display);font-size:2rem;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.h-stat p{font-size:.72rem;color:var(--muted);font-weight:500}
+.btn-primary{
+  display:inline-block;
+  background:linear-gradient(135deg,var(--accent),#ff7300);
+  color:#fff;padding:15px 38px;border-radius:10px;
+  font-weight:800;font-size:1rem;text-decoration:none;
+  box-shadow:0 6px 28px rgba(255,69,0,.45);
+  transition:transform .25s,box-shadow .25s;letter-spacing:.3px;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 38px rgba(255,69,0,.65)}
+
+/* DIVIDER */
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent);margin:0 20px}
+
+/* SECTION */
+.section{padding:60px 20px;max-width:1060px;margin:0 auto}
+.eyebrow{font-size:.68rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.sec-title{font-family:var(--display);font-size:clamp(1.8rem,5vw,3rem);letter-spacing:1px;margin-bottom:36px;line-height:1.1}
+
+/* PRODUCTS GRID */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.prod-card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;
+  overflow:hidden;transition:transform .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.prod-card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.prod-thumb{
+  height:180px;display:flex;align-items:center;justify-content:center;
+  font-size:4rem;position:relative;
+}
+.prod-thumb.t1{background:linear-gradient(135deg,#1a0a00,#3d1500)}
+.prod-thumb.t2{background:linear-gradient(135deg,#0a001a,#1f0040)}
+.prod-thumb.t3{background:linear-gradient(135deg,#001a0a,#003d1a)}
+.prod-thumb.t4{background:linear-gradient(135deg,#1a1000,#3d2800)}
+.prod-badge{
+  position:absolute;top:10px;right:10px;
+  background:var(--accent);color:#fff;font-size:.65rem;font-weight:800;
+  padding:4px 10px;border-radius:6px;letter-spacing:.5px;
+}
+.prod-body{padding:20px;flex:1;display:flex;flex-direction:column}
+.prod-body h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.prod-body p{font-size:.78rem;color:var(--muted);margin-bottom:14px;flex:1}
+.prod-footer{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
+.prod-price{display:flex;align-items:center;gap:8px}
+.prod-price .orig{font-size:.8rem;color:var(--muted);text-decoration:line-through}
+.prod-price .new{font-family:var(--display);font-size:1.5rem;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.prod-btn{
+  background:var(--accent);color:#fff;padding:8px 16px;border-radius:7px;
+  font-size:.78rem;font-weight:700;text-decoration:none;
+  transition:opacity .2s;white-space:nowrap;
+}
+.prod-btn:hover{opacity:.85}
+
+/* FEATURES STRIP */
+.features-strip{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:12px;
+  padding:40px 20px;
+}
+.feat-pill{
+  background:var(--card);border:1px solid var(--border);border-radius:30px;
+  padding:10px 20px;font-size:.8rem;font-weight:600;
+  display:flex;align-items:center;gap:8px;
+}
+
+/* TESTIMONIALS */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.testi-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px}
+.stars{color:var(--gold);font-size:.85rem;margin-bottom:8px}
+.testi-card p{font-size:.82rem;color:var(--muted);font-style:italic;margin-bottom:14px}
+.testi-author{display:flex;align-items:center;gap:10px}
+.avatar{width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--gold));
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem}
+.tname{font-size:.8rem;font-weight:600}
+.trole{font-size:.7rem;color:var(--muted)}
+
+/* ABOUT SECTION */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:640px){.about-grid{grid-template-columns:1fr}}
+.about-visual{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;
+  height:260px;display:flex;align-items:center;justify-content:center;
+  font-size:5rem;
+  background:linear-gradient(135deg,#1a0a00,#0a001a);
+}
+.about-text h2{font-family:var(--display);font-size:2.2rem;letter-spacing:1px;margin-bottom:14px}
+.about-text p{font-size:.86rem;color:var(--muted);margin-bottom:10px}
+.about-points{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.about-points li{font-size:.83rem;display:flex;align-items:center;gap:8px}
+.about-points li::before{content:'✓';color:var(--green);font-weight:800}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:10px}
+details{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+details[open]{border-color:var(--accent)}
+summary{padding:16px 20px;font-weight:700;font-size:.88rem;cursor:pointer;
+  list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'＋';color:var(--accent);font-size:1.1rem}
+details[open] summary::after{content:'－'}
+.faq-body{padding:0 20px 16px;font-size:.82rem;color:var(--muted);line-height:1.7}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--border);padding:40px 24px 28px;text-align:center;
+}
+.foot-logo{font-family:var(--display);font-size:1.6rem;letter-spacing:3px;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
+.foot-links{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 20px;margin-bottom:16px}
+.foot-links a{color:var(--muted);text-decoration:none;font-size:.78rem;transition:color .2s}
+.foot-links a:hover{color:var(--accent)}
+.foot-copy{font-size:.74rem;color:var(--muted)}
+
+/* STICKY BAR */
+.buy-bar{
+  position:fixed;bottom:0;left:0;right:0;
+  background:rgba(7,7,13,.97);backdrop-filter:blur(14px);
+  border-top:1px solid var(--border);
+  padding:10px 24px;display:flex;align-items:center;
+  justify-content:space-between;gap:12px;z-index:300;flex-wrap:wrap;
+}
+.spacer{height:64px}
+
+@media(max-width:600px){
+  .nav-links{display:none}
+  .buy-bar{flex-direction:column;text-align:center;gap:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="urgency-bar">🔥 सभी Bundles पर 75% OFF — आज का LAST DAY! First 100 Buyers को FREE Bonuses 🔥</div>
+
+<nav>
+  <a href="index.html" class="logo">JHAUA.STORE</a>
+  <div class="nav-links">
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="payment.html" class="nav-btn">🛒 Shop Now</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">🇮🇳 India's #1 Viral Reels Store</div>
+  <h1>Grow Fast With<br/><span class="hl">Viral Reels</span></h1>
+  <p class="hero-sub">Ready-to-post bundles for Indian creators — download करो, upload करो, viral हो जाओ।</p>
+  <div class="hero-stats">
+    <div class="h-stat"><div class="num">50,000+</div><p>Happy Creators</p></div>
+    <div class="h-stat"><div class="num">20,000+</div><p>Videos Delivered</p></div>
+    <div class="h-stat"><div class="num">4.9★</div><p>Avg Rating</p></div>
+  </div>
+  <a href="#shop" class="btn-primary">🎬 सभी Bundles देखो →</a>
+</div>
+
+<!-- FEATURES STRIP -->
+<div class="features-strip">
+  <div class="feat-pill">⚡ Instant Download</div>
+  <div class="feat-pill">✅ Copyright-Free</div>
+  <div class="feat-pill">🚫 No Watermark</div>
+  <div class="feat-pill">📺 HD Quality</div>
+  <div class="feat-pill">♾️ Lifetime Access</div>
+  <div class="feat-pill">🛡️ 7-Day Refund</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- SHOP / PRODUCTS -->
+<div class="section" id="shop">
+  <div class="eyebrow">Our Products</div>
+  <div class="sec-title">सभी Viral Bundles</div>
+  <div class="products-grid">
+
+    <div class="prod-card">
+      <div class="prod-thumb t1">
+        🏃‍♂️
+        <span class="prod-badge">BESTSELLER</span>
+      </div>
+      <div class="prod-body">
+        <h3>2300+ Stickman Reels Bundle</h3>
+        <p>Trending stickman animations — faceless creators, meme pages, humor & POV content के लिए perfect।</p>
+        <div class="prod-footer">
+          <div class="prod-price">
+            <span class="orig">₹1499</span>
+            <span class="new">₹249</span>
+          </div>
+          <a href="stickman-bundle.html" class="prod-btn">Buy Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card">
+      <div class="prod-thumb t2">
+        💪
+        <span class="prod-badge">HOT</span>
+      </div>
+      <div class="prod-body">
+        <h3>1000+ AI Hindi Health Reels</h3>
+        <p>Health & fitness niche के लिए ready-to-post Hindi reels। Daily post करो बिना effort के।</p>
+        <div class="prod-footer">
+          <div class="prod-price">
+            <span class="orig">₹999</span>
+            <span class="new">₹199</span>
+          </div>
+          <a href="payment.html" class="prod-btn">Buy Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card">
+      <div class="prod-thumb t3">
+        🌟
+        <span class="prod-badge">NEW</span>
+      </div>
+      <div class="prod-body">
+        <h3>10,000+ AI Lifestyle Reels</h3>
+        <p>Mega lifestyle pack — सालों का content एक bundle में। Instagram & Facebook दोनों के लिए।</p>
+        <div class="prod-footer">
+          <div class="prod-price">
+            <span class="orig">₹1999</span>
+            <span class="new">₹399</span>
+          </div>
+          <a href="payment.html" class="prod-btn">Buy Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card">
+      <div class="prod-thumb t4">
+        🔥
+        <span class="prod-badge">TRENDING</span>
+      </div>
+      <div class="prod-body">
+        <h3>600+ AI Motivational Reels</h3>
+        <p>Viral motivation content — quotes, success stories, mindset reels। High engagement guaranteed।</p>
+        <div class="prod-footer">
+          <div class="prod-price">
+            <span class="orig">₹799</span>
+            <span class="new">₹149</span>
+          </div>
+          <a href="payment.html" class="prod-btn">Buy Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card">
+      <div class="prod-thumb t1">
+        🏆
+      </div>
+      <div class="prod-body">
+        <h3>500+ Bigg Boss Reels Bundle</h3>
+        <p>Trending Bigg Boss clips — high engagement content। Drama, fights & entertainment reels।</p>
+        <div class="prod-footer">
+          <div class="prod-price">
+            <span class="orig">₹699</span>
+            <span class="new">₹149</span>
+          </div>
+          <a href="payment.html" class="prod-btn">Buy Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prod-card">
+      <div class="prod-thumb t2">
+        💼
+      </div>
+      <div class="prod-body">
+        <h3>200+ Business Reels Bundle</h3>
+        <p>Business, entrepreneur & money mindset content। Professional creators के लिए।</p>
+        <div class="prod-footer">
+          <div class="prod-price">
+            <span class="orig">₹599</span>
+            <span class="new">₹129</span>
+          </div>
+          <a href="payment.html" class="prod-btn">Buy Now →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+  <div class="about-grid">
+    <div class="about-visual">🎬</div>
+    <div class="about-text">
+      <div class="eyebrow">About Us</div>
+      <h2>हम कौन हैं?</h2>
+      <p>jhaua.store India के fastest growing digital content store है। हम Indian creators के लिए high-quality, ready-to-post viral reels bundles provide करते हैं।</p>
+      <p>हमारा goal है कि हर creator — चाहे beginner हो या pro — बिना किसी skill या expensive tools के viral content बना सके।</p>
+      <ul class="about-points">
+        <li>50,000+ satisfied customers across India</li>
+        <li>सभी bundles 100% copyright-free</li>
+        <li>Instant delivery — कोई wait नहीं</li>
+        <li>7-day money back guarantee</li>
+        <li>Indian payment methods accepted</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- TESTIMONIALS -->
+<div class="section">
+  <div class="eyebrow">Reviews</div>
+  <div class="sec-title">9570+ Happy Customers</div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>"Stickman bundle से मेरी Reel 2 लाख views पर गई! Absolutely worth it।"</p>
+      <div class="testi-author">
+        <div class="avatar">R</div>
+        <div><div class="tname">Rahul Sharma</div><div class="trole">Content Creator, Delhi</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>"Instant download मिला और quality बहुत अच्छी है। Repeat customer हूँ!"</p>
+      <div class="testi-author">
+        <div class="avatar">P</div>
+        <div><div class="tname">Priya Verma</div><div class="trole">Instagrammer, Mumbai</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>"Clients को impress करने के लिए use किया। सब बोले 'यह professional है!'।"</p>
+      <div class="testi-author">
+        <div class="avatar">A</div>
+        <div><div class="tname">Amit Patel</div><div class="trole">Freelancer, Ahmedabad</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>"Paise wasool! Health reels bundle से मेरा page 10k followers तक गया।"</p>
+      <div class="testi-author">
+        <div class="avatar">S</div>
+        <div><div class="tname">Sneha Gupta</div><div class="trole">Health Page Owner, Pune</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- FAQ -->
+<div class="section" id="faq">
+  <div class="eyebrow">FAQ</div>
+  <div class="sec-title">अक्सर पूछे जाने वाले सवाल</div>
+  <div class="faq-list">
+    <details><summary>Product कब मिलेगा?</summary><div class="faq-body">Payment के बाद automatically download page redirect होगा। Email पर भी link आएगा (5-10 min)। Spam folder check करें।</div></details>
+    <details><summary>Payment safe है?</summary><div class="faq-body">हाँ — trusted payment gateway use होता है। UPI, Cards, Net Banking सब accept होते हैं।</div></details>
+    <details><summary>Refund policy क्या है?</summary><div class="faq-body">7-day full money-back guarantee। कोई सवाल नहीं पूछा जाएगा।</div></details>
+    <details><summary>क्या YouTube पर use कर सकते हैं?</summary><div class="faq-body">नहीं — सिर्फ Instagram और Facebook Reels के लिए। YouTube policy allow नहीं करती।</div></details>
+    <details><summary>Lifetime access मिलेगा?</summary><div class="faq-body">हाँ — एक बार खरीदो, हमेशा के लिए yours। Download करके रखना recommended है।</div></details>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<div class="section" id="contact" style="text-align:center">
+  <div class="eyebrow">Contact</div>
+  <div class="sec-title">हमसे बात करो</div>
+  <p style="color:var(--muted);font-size:.88rem;margin-bottom:24px">कोई भी सवाल या problem हो — हम यहाँ हैं।</p>
+  <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap">
+    <a href="mailto:support@jhaua.store" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 24px;color:var(--text);text-decoration:none;font-size:.85rem;font-weight:600">📧 support@jhaua.store</a>
+    <a href="#" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 24px;color:var(--text);text-decoration:none;font-size:.85rem;font-weight:600">💬 WhatsApp Support</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-logo">JHAUA.STORE</div>
+  <p style="font-size:.78rem;color:var(--muted);margin-bottom:16px">Digital Products for Indian Creators 🇮🇳</p>
+  <div class="foot-links">
+    <a href="index.html">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Refund Policy</a>
+    <a href="#">Terms</a>
+  </div>
+  <div class="foot-copy">© 2025 jhaua.store — All Rights Reserved</div>
+</footer>
+
+<div class="buy-bar">
+  <div style="font-size:.82rem">🔥 Stickman Bundle — <strong style="color:var(--gold)">₹249 Only</strong> <span style="color:var(--muted);font-size:.72rem">⏳ Offer Today Only</span></div>
+  <a href="stickman-bundle.html" class="nav-btn">🛒 अभी खरीदें →</a>
+</div>
+<div class="spacer"></div>
+
+</body>
+</html>
